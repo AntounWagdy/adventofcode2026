@@ -1,0 +1,11 @@
+# Compiled binaries
+*.out
+*.o
+*.a
+*.so
+*.exe
+
+# Test build output
+build/
+__pycache__/
+.pytest_cache/
